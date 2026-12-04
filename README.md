@@ -7,6 +7,7 @@ A collection of Unity games. Open each game folder in Unity Hub as its own proje
 | Folder | Game |
 | --- | --- |
 | `BugSquash/` | **Bug Squash: Sprint Survival** — story-driven top-down 2D arena shooter |
+| `Game02-KelaMan/` | **KelaMan** |
 
 ## How to open a game
 
