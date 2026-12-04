@@ -1,0 +1,32 @@
+# Unity generated / local folders (every game subfolder)
+**/Library/
+**/Temp/
+**/Obj/
+**/Build/
+**/Builds/
+**/Logs/
+**/UserSettings/
+**/.vs/
+**/.idea/
+
+# IDE / project files Unity regenerates
+**/*.csproj
+**/*.sln
+**/*.suo
+**/*.user
+**/*.userprefs
+**/*.pidb
+**/*.booproj
+**/*.svd
+**/*.pdb
+**/*.mdb
+**/*.opendb
+**/*.VC.db
+
+# OS
+.DS_Store
+**/.DS_Store
+
+# Crash / memory dumps
+**/sysinfo.txt
+**/crashlytics-build.properties
