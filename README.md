@@ -7,6 +7,7 @@ A collection of Unity games. Open each game folder in Unity Hub as its own proje
 | Folder | Game |
 | --- | --- |
 | `BugSquash/` | **Bug Squash: Sprint Survival** — story-driven top-down 2D arena shooter |
+| `Game04-BreathOfTheMaze/` | **Breath of the Maze** — 2D puzzle-platformer with time attack (six Night levels) |
 
 ## How to open a game
 
