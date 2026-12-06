@@ -40,10 +40,21 @@ Plug the controller in **before** you press Play. These instructions use Xbox na
 
 4. In Unity Hub choose **Open** and select **one game folder**, not the repo root. The root is not a Unity project.
 5. Wait until the import bar finishes.
-6. Open the scene named in that game’s section below, then press the **Play** button at the top of the editor.
+6. Open the scene named in that game’s section below, then press the **Play** button at the top of the editor. Each game folder also has its own `README.md`.
 7. To leave play mode, press Play again.
 
 Do not build a player unless you want a standalone app. Pressing Play inside the editor is enough to play.
+
+## Games
+
+| Game | Folder | Author | README |
+| --- | --- | --- | --- |
+| Bug Squash | `BugSquash/` | Sansika Kodithuwakku | [BugSquash/README.md](BugSquash/README.md) |
+| Dragon Fist Champions | `DragonFistChampions/` | Henri Jokinen | [DragonFistChampions/README.md](DragonFistChampions/README.md) |
+| Kela Man | `KelaMan/` | Timi Hyttinen | [KelaMan/README.md](KelaMan/README.md) |
+| Falling Grove | `FallingGrove/` | tut-morimoto | [FallingGrove/README.md](FallingGrove/README.md) |
+| Breath of the Maze | `BreathOfTheMaze/` | tut-morimoto | [BreathOfTheMaze/README.md](BreathOfTheMaze/README.md) |
+| Moomin Trail | `MoominTrail/` | tut-morimoto | [MoominTrail/README.md](MoominTrail/README.md) |
 
 ## Bug Squash
 
