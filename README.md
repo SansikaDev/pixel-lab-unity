@@ -55,6 +55,7 @@ Do not build a player unless you want a standalone app. Pressing Play inside the
 | Falling Grove | `FallingGrove/` | tut-morimoto | [FallingGrove/README.md](FallingGrove/README.md) |
 | Breath of the Maze | `BreathOfTheMaze/` | tut-morimoto | [BreathOfTheMaze/README.md](BreathOfTheMaze/README.md) |
 | Moomin Trail | `MoominTrail/` | tut-morimoto | [MoominTrail/README.md](MoominTrail/README.md) |
+| FPS | `FPSGAME/` | Not specified | Not included |
 
 ## Bug Squash
 
