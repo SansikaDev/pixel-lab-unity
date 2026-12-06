@@ -1,6 +1,6 @@
 # Pixel Lab Unity
 
-Six Unity games. Each folder is its own project. Every game can be played with a controller (Xbox, PlayStation, or any gamepad Unity recognizes). A keyboard still works if no pad is plugged in.
+Seven Unity games. Each folder is its own project. Six of them can be played with a controller (Xbox, PlayStation, or any gamepad Unity recognizes). Pallojahti is keyboard and mouse. A keyboard still works in every game.
 
 Plug the controller in **before** you press Play. These instructions use Xbox names. On a PlayStation pad they map like this:
 
@@ -24,12 +24,13 @@ Plug the controller in **before** you press Play. These instructions use Xbox na
 | Falling Grove | tut-morimoto |
 | Breath of the Maze | tut-morimoto |
 | Moomin Trail | tut-morimoto |
+| Pallojahti | Eetu |
 
 ## Install
 
 1. Install [Unity Hub](https://unity.com/download).
 2. In Unity Hub, install **Unity 6000.6**.
-   - `BugSquash`, `DragonFistChampions`, and `KelaMan` were saved with **6000.6.8f1**.
+   - `BugSquash`, `DragonFistChampions`, `KelaMan`, and `FPSGAME` were saved with **6000.6.8f1**.
    - `FallingGrove`, `BreathOfTheMaze`, and `MoominTrail` were saved with **6000.6.7f1**.
    - If Hub offers to open a 6000.6.7 project in 6000.6.8, that is fine.
 3. Clone this repo (or download the `main` branch):
@@ -55,7 +56,7 @@ Do not build a player unless you want a standalone app. Pressing Play inside the
 | Falling Grove | `FallingGrove/` | tut-morimoto | [FallingGrove/README.md](FallingGrove/README.md) |
 | Breath of the Maze | `BreathOfTheMaze/` | tut-morimoto | [BreathOfTheMaze/README.md](BreathOfTheMaze/README.md) |
 | Moomin Trail | `MoominTrail/` | tut-morimoto | [MoominTrail/README.md](MoominTrail/README.md) |
-| FPS | `FPSGAME/` | Not specified | Not included |
+| Pallojahti | `FPSGAME/` | Eetu | [FPSGAME/README.md](FPSGAME/README.md) |
 
 ## Bug Squash
 
@@ -195,3 +196,28 @@ Learn-to-code puzzle. Ten valley levels. You do not steer the character directly
 Turn Left, Repeat, If, and Clear are on screen. Move the cursor onto that button and press **A**.
 
 **Mouse:** click the same buttons. On level select, click a level or move the cursor with the stick and confirm with **A**.
+
+## Pallojahti
+
+Author: Eetu  
+Folder: `FPSGAME/`  
+Scene: `Assets/Scenes/SampleScene.unity`
+
+First-person arena. Walk up to the switch and press **E** to start. Orbs spawn in the arena. Shoot them with the AK-47 or cut them with the knife. The HUD counts how many you have collected. Press **E** at the switch again to stop and see the total.
+
+This game reads the keyboard and mouse only. It does not read a controller.
+
+**Keyboard and mouse**
+
+| Action | Input |
+| --- | --- |
+| Move | `W A S D` or arrow keys |
+| Look | Mouse |
+| Jump | `Space` |
+| Unlock or lock the cursor | `Esc` |
+| AK-47 | `1` |
+| Knife | `3` |
+| Fire or slash | Left mouse button (hold to fire the rifle) |
+| Stab | Right mouse button, with the knife out |
+| Reload | `R` |
+| Start or stop the round | `E`, while standing at the switch |

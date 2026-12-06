@@ -18,6 +18,7 @@ Open one game folder in Unity Hub, not the repo root. Install steps for the whol
 | Falling Grove | [`FallingGrove/`](../FallingGrove/README.md) | tut-morimoto |
 | **Breath of the Maze** (this folder) | `BreathOfTheMaze/` | tut-morimoto |
 | Moomin Trail | [`MoominTrail/`](../MoominTrail/README.md) | tut-morimoto |
+| Pallojahti | [`FPSGAME/`](../FPSGAME/README.md) | Eetu |
 
 ## How to run
 
